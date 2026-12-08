@@ -1,0 +1,112 @@
+[
+  {
+    "file": "chapters/preface.md",
+    "title": "Preface",
+    "part": "Opening"
+  },
+  {
+    "file": "chapters/part-i.md",
+    "title": "I · Hardware",
+    "part": "Part I · Hardware"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Boolean Logic",
+    "part": "Part I · Hardware"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Boolean Arithmetic",
+    "part": "Part I · Hardware"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Memory",
+    "part": "Part I · Hardware"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Machine Language",
+    "part": "Part I · Hardware"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Computer Architecture",
+    "part": "Part I · Hardware"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Assembler",
+    "part": "Part I · Hardware"
+  },
+  {
+    "file": "chapters/part-ii.md",
+    "title": "II · Software",
+    "part": "Part II · Software"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Virtual Machine I: Processing",
+    "part": "Part II · Software"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Virtual Machine II: Control",
+    "part": "Part II · Software"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · High-Level Language",
+    "part": "Part II · Software"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Compiler I: Syntax Analysis",
+    "part": "Part II · Software"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Compiler II: Code Generation",
+    "part": "Part II · Software"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Operating System",
+    "part": "Part II · Software"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · More Fun to Go",
+    "part": "Part II · Software"
+  },
+  {
+    "file": "chapters/a1.md",
+    "title": "A1 · Boolean Function Synthesis",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/a2.md",
+    "title": "A2 · Hardware Description Language",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/a3.md",
+    "title": "A3 · Test Description Language",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/a4.md",
+    "title": "A4 · The Hack Chip Set",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/a5.md",
+    "title": "A5 · The Hack Character Set",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/a6.md",
+    "title": "A6 · The Jack OS API",
+    "part": "Appendices"
+  }
+]
